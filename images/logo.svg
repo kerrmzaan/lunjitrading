@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="lgrad" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00f0ff"/>
+      <stop offset="50%" stop-color="#8b5cf6"/>
+      <stop offset="100%" stop-color="#ff00d4"/>
+    </linearGradient>
+    <linearGradient id="lgrad2" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00ff88"/>
+      <stop offset="100%" stop-color="#00f0ff"/>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="1.5" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <!-- Outer hexagon -->
+  <path d="M32 4 L56 18 L56 46 L32 60 L8 46 L8 18 Z" stroke="url(#lgrad)" stroke-width="2" fill="none" opacity="0.4"/>
+  <!-- Inner hexagon -->
+  <path d="M32 12 L48 21 L48 43 L32 52 L16 43 L16 21 Z" stroke="url(#lgrad2)" stroke-width="1.5" fill="none" opacity="0.7"/>
+  <!-- Core letter L -->
+  <g filter="url(#glow)">
+    <path d="M24 20 L24 44 L40 44" stroke="url(#lgrad)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  </g>
+  <!-- Pulse dot -->
+  <circle cx="40" cy="44" r="2.5" fill="#00ff88" filter="url(#glow)"/>
+  <!-- Tech accent lines -->
+  <line x1="8" y1="32" x2="14" y2="32" stroke="#00f0ff" stroke-width="1" opacity="0.6"/>
+  <line x1="50" y1="32" x2="56" y2="32" stroke="#ff00d4" stroke-width="1" opacity="0.6"/>
+  <line x1="32" y1="60" x2="32" y2="54" stroke="#00ff88" stroke-width="1" opacity="0.6"/>
+</svg>

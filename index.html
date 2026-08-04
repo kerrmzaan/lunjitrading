@@ -1,0 +1,591 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lunji Trading — Minimalist Design · Privacy-First · Programmatic Innovation Studio</title>
+<meta name="description" content="Lunji Trading is an international R&D studio focused on programmatic audio synthesis, immersive interaction design, privacy-first engineering, and minimalist digital products. Crafted in the United Kingdom, shipped globally.">
+<meta name="keywords" content="Lunji Trading, programmatic generation, minimalist design, privacy-first, immersive UX, app studio, UK software house, GDPR-compliant">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://lunjitrading.com/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Lunji Trading — Programmatic Innovation Studio">
+<meta property="og:description" content="Independent R&D studio shipping minimalist, privacy-first applications.">
+<meta property="og:url" content="https://lunjitrading.com/">
+<meta property="og:image" content="https://lunjitrading.com/images/og-cover.png">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Lunji Trading — Programmatic Innovation Studio">
+<meta name="twitter:description" content="Privacy-first, minimalist, programmatic R&D studio.">
+<meta name="theme-color" content="#050816">
+<link rel="icon" type="image/svg+xml" href="images/logo.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;800;900&family=JetBrains+Mono:wght@400;500;600&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+<div class="loader" aria-hidden="true">
+<img class="loader-logo" src="images/logo.svg" alt="Lunji Trading">
+<div class="loader-bar"></div>
+<div class="loader-text">Booting Mission Control</div>
+</div>
+<div class="scanlines" aria-hidden="true"></div>
+<div class="particles" aria-hidden="true"></div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<defs>
+<symbol id="ic-shield" viewBox="0 0 24 24" fill="none"><path d="M12 22C12 22 20 18 20 12V5L12 2L4 5V12C4 18 12 22 12 22Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M9 12L11 14L15 10" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="ic-code" viewBox="0 0 24 24" fill="none"><path d="M8 6L2 12L8 18M16 6L22 12L16 18M14 4L10 20" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="ic-sparkle" viewBox="0 0 24 24" fill="none"><path d="M12 3L14 10L21 12L14 14L12 21L10 14L3 12L10 10L12 3Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+<symbol id="ic-bolt" viewBox="0 0 24 24" fill="none"><path d="M13 2L3 14H12L11 22L21 10H12L13 2Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+<symbol id="ic-globe" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2"/><path d="M2 12H22M12 2C14.5 5 16 8.5 16 12C16 15.5 14.5 19 12 22C9.5 19 8 15.5 8 12C8 8.5 9.5 5 12 2Z" stroke="currentColor" stroke-width="2"/></symbol>
+<symbol id="ic-lock" viewBox="0 0 24 24" fill="none"><rect x="3" y="11" width="18" height="11" rx="2" stroke="currentColor" stroke-width="2"/><path d="M7 11V7C7 4.24 9.24 2 12 2C14.76 2 17 4.24 17 7V11" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="16" r="1.5" fill="currentColor"/></symbol>
+<symbol id="ic-arrow-right" viewBox="0 0 24 24" fill="none"><path d="M5 12H19M19 12L12 5M19 12L12 19" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="ic-menu" viewBox="0 0 24 24" fill="none"><path d="M3 6H21M3 12H21M3 18H21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+<symbol id="ic-arrow-up" viewBox="0 0 24 24" fill="none"><path d="M12 19V5M12 5L5 12M12 5L19 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="ic-fingerprint" viewBox="0 0 24 24" fill="none"><path d="M12 11V16C12 18.21 13.79 20 16 20M6 11C6 7.69 8.69 5 12 5C15.31 5 18 7.69 18 11V16M9 11V17C9 17.74 9.4 18.39 10 18.79M3 11V16M21 11V16M12 8V12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+<symbol id="ic-palette" viewBox="0 0 24 24" fill="none"><path d="M12 22C17.52 22 22 17.52 22 12C22 6.48 17.52 2 12 2C6.48 2 2 6.48 2 12C2 13.78 2.45 15.45 3.24 16.9C3.55 17.45 4.06 17.83 4.67 17.83H6C7.1 17.83 8 16.93 8 15.83C8 15.31 8.21 14.83 8.58 14.46C8.95 14.09 9.43 13.88 9.95 13.88H13.66C14.81 13.88 15.66 12.83 15.43 11.7C15.27 10.92 14.62 10.36 13.83 10.32L12.5 10.26C11.84 10.22 11.25 9.86 10.94 9.29L10.5 8.49C10.2 7.93 9.65 7.57 9.05 7.51L8.42 7.45" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><circle cx="7.5" cy="10.5" r="1.5" fill="currentColor"/><circle cx="12" cy="7.5" r="1.5" fill="currentColor"/><circle cx="16.5" cy="10.5" r="1.5" fill="currentColor"/></symbol>
+<symbol id="ic-target" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="6" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="2" fill="currentColor"/></symbol>
+<symbol id="ic-cube" viewBox="0 0 24 24" fill="none"><path d="M21 16V8C21 7.45 20.78 6.92 20.41 6.55L13.41 1.83C12.85 1.45 12.15 1.45 11.59 1.83L4.59 6.55C4.22 6.92 4 7.45 4 8V16C4 16.55 4.22 17.08 4.59 17.45L11.59 22.17C12.15 22.55 12.85 22.55 13.41 22.17L20.41 17.45C20.78 17.08 21 16.55 21 16Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M7.5 8.5L12 11L16.5 8.5M12 11V21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+<symbol id="ic-network" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="5" r="2" stroke="currentColor" stroke-width="2"/><circle cx="5" cy="19" r="2" stroke="currentColor" stroke-width="2"/><circle cx="19" cy="19" r="2" stroke="currentColor" stroke-width="2"/><path d="M12 7V11M12 11L6.5 17M12 11L17.5 17" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+<symbol id="ic-database" viewBox="0 0 24 24" fill="none"><ellipse cx="12" cy="5" rx="9" ry="3" stroke="currentColor" stroke-width="2"/><path d="M3 5V12C3 13.66 7.03 15 12 15C16.97 15 21 13.66 21 12V5M3 12V19C3 20.66 7.03 22 12 22C16.97 22 21 20.66 21 19V12" stroke="currentColor" stroke-width="2"/></symbol>
+<symbol id="ic-bulb" viewBox="0 0 24 24" fill="none"><path d="M9 18H15M10 22H14M12 2C8.13 2 5 5.13 5 9C5 11.38 6.19 13.47 8 14.74V17C8 17.55 8.45 18 9 18H15C15.55 18 16 17.55 16 17V14.74C17.81 13.47 19 11.38 19 9C19 5.13 15.87 2 12 2Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="ic-chart" viewBox="0 0 24 24" fill="none"><path d="M3 3V21H21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M7 14L11 10L15 14L20 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="7" cy="14" r="1.5" fill="currentColor"/><circle cx="11" cy="10" r="1.5" fill="currentColor"/><circle cx="15" cy="14" r="1.5" fill="currentColor"/><circle cx="20" cy="7" r="1.5" fill="currentColor"/></symbol>
+<symbol id="ic-news" viewBox="0 0 24 24" fill="none"><path d="M19 20H5C3.9 20 3 19.1 3 18V6C3 4.9 3.9 4 5 4H17L21 8V18C21 19.1 20.1 20 19 20Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M17 4V8H21M7 10H15M7 13H15M7 16H11" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+</defs>
+</svg>
+<header class="site-header" role="banner">
+<div class="nav-wrap">
+<a class="brand" href="index.html" aria-label="Lunji Trading home">
+<img class="brand-logo" src="images/logo.svg" alt="Lunji Trading logo">
+<span class="brand-text">
+<span class="brand-main">LUNJI TRADING</span>
+<span class="brand-sub">/ R&D /</span>
+</span>
+</a>
+<nav class="main-nav" aria-label="Primary navigation">
+<a class="nav-link active" href="index.html">Home</a>
+<a class="nav-link" href="services.html">Services</a>
+<a class="nav-link" href="advantages.html">Advantages</a>
+<a class="nav-link" href="news.html">Updates</a>
+<a class="nav-link" href="contact.html">Contact</a>
+<a class="nav-link nav-cta" href="contact.html">Start Project →</a>
+</nav>
+<button class="nav-toggle" aria-label="Open menu" aria-expanded="false">
+<svg viewBox="0 0 24 24" fill="none"><use href="#ic-menu"/></svg>
+</button>
+</div>
+</header>
+<nav class="mobile-menu" aria-label="Mobile navigation">
+<a href="index.html">Home</a>
+<a href="services.html">Services</a>
+<a href="advantages.html">Advantages</a>
+<a href="news.html">Updates</a>
+<a href="contact.html">Contact</a>
+<a href="privacy.html">Privacy Policy</a>
+<a href="terms.html">Terms of Service</a>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="home">
+<canvas class="matrix-canvas" aria-hidden="true"></canvas>
+<div class="floating-shape shape-1" aria-hidden="true"></div>
+<div class="floating-shape shape-2" aria-hidden="true"></div>
+<div class="floating-shape shape-3" aria-hidden="true"></div>
+<div class="container">
+<div class="hero-inner">
+<div class="hero-text">
+<div class="hero-tag">
+<span class="pulse-dot"></span>
+SYSTEM ONLINE · STIRLING · UK · 2026
+</div>
+<h1 class="hero-title">
+<span class="line"><span>Minimalist Design.</span></span>
+<span class="line"><span>Privacy-First.</span></span>
+<span class="line"><span class="glitch" data-text="Experience Above All.">Experience Above All.</span></span>
+</h1>
+<p class="hero-desc">
+Lunji Trading is an independent research & development studio crafting programmatic, immersive digital products. We engineer tools that respect the user &mdash; where elegant minimalism, deterministic privacy, and human-centric interaction converge into technology that simply feels right.
+</p>
+<div class="hero-actions">
+<a class="btn btn-primary" href="services.html">
+Explore Services
+<svg width="18" height="18" viewBox="0 0 24 24" fill="none"><use href="#ic-arrow-right"/></svg>
+</a>
+<a class="btn btn-ghost" href="contact.html">Start a Conversation</a>
+</div>
+<div class="hero-metrics">
+<div class="hm-item">
+<span class="hm-num" data-count="12" data-suffix="+">0</span>
+<span class="hm-lab">APPS SHIPPED</span>
+</div>
+<span class="hm-divider"></span>
+<div class="hm-item">
+<span class="hm-num" data-count="4" data-suffix="">0</span>
+<span class="hm-lab">REGIONS</span>
+</div>
+<span class="hm-divider"></span>
+<div class="hm-item">
+<span class="hm-num" data-count="100" data-suffix="%">0</span>
+<span class="hm-lab">LOCAL-FIRST</span>
+</div>
+<span class="hm-divider"></span>
+<div class="hm-item">
+<span class="hm-num" data-count="0" data-suffix="">0</span>
+<span class="hm-lab">DATA BREACHES</span>
+</div>
+</div>
+</div>
+<div class="hero-visual">
+<div class="terminal">
+<div class="terminal-header">
+<span class="terminal-dot"></span>
+<span class="terminal-dot"></span>
+<span class="terminal-dot"></span>
+<span class="terminal-title">~/lunji/mission-control — bash</span>
+<span class="terminal-status"><span class="status-dot"></span>LIVE</span>
+</div>
+<div class="terminal-body" data-lines='["<span class=term-prompt>lunji@core</span>:<span class=term-path>~$</span> <span class=term-cmd>./initialize --mode=production --region=eu+us</span>", "<span class=term-out>→ Booting programmatic engine...</span>", "<span class=term-out>→ Loading minimalism.core [OK]</span>", "<span class=term-out>→ Loading privacy.shield [OK]</span>", "<span class=term-out>→ Generating interaction meshes...</span>", "<span class=term-prompt>lunji@core</span>:<span class=term-path>~$</span> <span class=term-cmd>cat identity.json</span>", "<span class=term-out>{ <span class=term-key>studio</span>: <span class=term-val>Lunji Trading</span>, <span class=term-key>region</span>: <span class=term-val>UK</span> }</span>", "<span class=term-prompt>lunji@core</span>:<span class=term-path>~$</span> <span class=term-cmd>status</span>", "<span class=term-out>ALL SYSTEMS NOMINAL · READY<span class=term-cursor></span></span>"]'></div>
+</div>
+<div class="orbit-badge orbit-1">
+<svg viewBox="0 0 24 24" fill="none"><use href="#ic-shield"/></svg>
+<span>Privacy Native</span>
+</div>
+<div class="orbit-badge orbit-2">
+<svg viewBox="0 0 24 24" fill="none"><use href="#ic-bolt"/></svg>
+<span>Native Speed</span>
+</div>
+<div class="orbit-badge orbit-3">
+<svg viewBox="0 0 24 24" fill="none"><use href="#ic-sparkle"/></svg>
+<span>Generative Core</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- MISSION CONTROL -->
+<section class="section" id="dashboard" style="padding-top:0;">
+<div class="container">
+<div class="dashboard">
+<div class="dash-header reveal">
+<span class="section-tag">// 01 · MISSION CONTROL</span>
+<h2 class="section-title">Live studio telemetry</h2>
+<p class="section-subtitle">A snapshot of how the studio operates in production &mdash; the principles, practices, and proofs that shape every ship.</p>
+</div>
+<div class="dash-grid">
+<div class="dash-tile reveal">
+<div class="dash-tile-head">
+<svg viewBox="0 0 24 24" fill="none"><use href="#ic-fingerprint"/></svg>
+<span>Identity</span>
+</div>
+<div class="dash-tile-body">
+<div class="kv-row"><span>Studio</span><strong>Lunji Trading</strong></div>
+<div class="kv-row"><span>Founded</span><strong>2022 · Q4</strong></div>
+<div class="kv-row"><span>Location</span><strong>Stirling, UK</strong></div>
+<div class="kv-row"><span>Core Team</span><strong>Veteran engineers</strong></div>
+<div class="kv-row"><span>Model</span><strong>Independent R&D</strong></div>
+</div>
+</div>
+<div class="dash-tile reveal">
+<div class="dash-tile-head">
+<svg viewBox="0 0 24 24" fill="none"><use href="#ic-chart"/></svg>
+<span>Telemetry</span>
+</div>
+<div class="dash-tile-body">
+<div class="kv-row"><span>Apps Shipped</span><strong><span data-count="12" data-suffix="+">0</span></strong></div>
+<div class="kv-row"><span>Store Regions</span><strong><span data-count="4" data-suffix="">0</span></strong></div>
+<div class="kv-row"><span>Local-First Rate</span><strong><span data-count="100" data-suffix="%">0</span></strong></div>
+<div class="kv-row"><span>Avg Team Yrs</span><strong><span data-count="10" data-suffix="+">0</span></strong></div>
+<div class="kv-row"><span>Privacy Audits</span><strong><span data-count="3" data-suffix="">0</span></strong></div>
+</div>
+</div>
+<div class="dash-tile reveal">
+<div class="dash-tile-head">
+<svg viewBox="0 0 24 24" fill="none"><use href="#ic-network"/></svg>
+<span>Live Indicators</span>
+</div>
+<div class="dash-tile-body">
+<div class="led-row"><span class="led led-on"></span><span>Studio system</span><strong>ONLINE</strong></div>
+<div class="led-row"><span class="led led-on"></span><span>Privacy vault</span><strong>SEALED</strong></div>
+<div class="led-row"><span class="led led-on"></span><span>Generative core</span><strong>RUNNING</strong></div>
+<div class="led-row"><span class="led led-on"></span><span>Build pipeline</span><strong>GREEN</strong></div>
+<div class="led-row"><span class="led led-on"></span><span>Audit log</span><strong>CLEAN</strong></div>
+</div>
+</div>
+<div class="dash-tile reveal">
+<div class="dash-tile-head">
+<svg viewBox="0 0 24 24" fill="none"><use href="#ic-news"/></svg>
+<span>Recent Activity</span>
+</div>
+<div class="dash-tile-body">
+<div class="act-row"><span class="act-time">2026·07·18</span><span>DeedLock 2.0 launch</span></div>
+<div class="act-row"><span class="act-time">2026·07·04</span><span>On-device LLM benchmark</span></div>
+<div class="act-row"><span class="act-time">2026·06·22</span><span>EU AI Act compliance</span></div>
+<div class="act-row"><span class="act-time">2026·06·10</span><span>Two senior hires joined</span></div>
+<div class="act-row"><span class="act-time">2026·05·14</span><span>Cadence public beta</span></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- PILLARS -->
+<section class="section" id="pillars">
+<div class="container">
+<div class="center-header reveal">
+<span class="section-tag">// 02 · CORE PILLARS</span>
+<h2 class="section-title">Three principles, one philosophy</h2>
+<p class="section-subtitle">Every product we ship is anchored to the same north-star principles &mdash; minimalist by design, private by default, human by intent.</p>
+</div>
+<div class="card-grid grid-3">
+<div class="cyber-card reveal">
+<span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span>
+<div class="card-icon"><svg viewBox="0 0 24 24"><use href="#ic-palette"/></svg></div>
+<div class="card-meta">// PILLAR_01 · AESTHETIC</div>
+<h3>Minimalist by Design</h3>
+<p>We obsess over reduction. Every pixel, every interaction, every line of code exists for a reason. The result is software that breathes &mdash; quiet, focused, and unmistakably refined.</p>
+<a class="card-link" href="advantages.html">Explore Aesthetic</a>
+</div>
+<div class="cyber-card reveal">
+<span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span>
+<div class="card-icon"><svg viewBox="0 0 24 24"><use href="#ic-shield"/></svg></div>
+<div class="card-meta">// PILLAR_02 · FOUNDATION</div>
+<h3>Privacy First, Forever</h3>
+<p>Local-first architecture, end-to-end encryption, and zero cloud tracking. Your data lives on your device, where it belongs.</p>
+<a class="card-link" href="privacy.html">Read Privacy Charter</a>
+</div>
+<div class="cyber-card reveal">
+<span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span>
+<div class="card-icon"><svg viewBox="0 0 24 24"><use href="#ic-sparkle"/></svg></div>
+<div class="card-meta">// PILLAR_03 · EXPERIENCE</div>
+<h3>Experience Above All</h3>
+<p>Programmatic generation, organic interaction, ambient motion. We translate complex engineering into intuitive flow.</p>
+<a class="card-link" href="advantages.html">Discover Craft</a>
+</div>
+</div>
+</div>
+</section>
+
+<!-- APP MATRIX -->
+<section class="section" id="portfolio" style="background: linear-gradient(180deg, transparent, rgba(15, 21, 53, 0.3), transparent);">
+<div class="container">
+<div class="center-header reveal">
+<span class="section-tag">// 03 · APP MATRIX</span>
+<h2 class="section-title">Selected Works · Live on the App Store</h2>
+<p class="section-subtitle">A curated matrix of native iOS utilities spanning automation, valuation, analytics, security, capture, and budget orchestration.</p>
+</div>
+<div class="apps-grid">
+<article class="app-card reveal">
+<div class="app-content">
+<div class="app-head">
+<div class="app-icon"><svg viewBox="0 0 24 24" fill="none"><path d="M9 18V5L21 3V16M9 18C9 19.66 7.66 21 6 21C4.34 21 3 19.66 3 18C3 16.34 4.34 15 6 15C7.66 15 9 16.34 9 18ZM21 16C21 17.66 19.66 19 18 19C16.34 19 15 17.66 15 16C15 14.34 16.34 13 18 13C19.66 13 21 14.34 21 16Z" stroke="currentColor" stroke-width="2"/></svg></div>
+<div><h4>FlowScript</h4><span class="app-cat">Local Automation</span></div>
+</div>
+<p>Native iOS automation engine for executing user-defined scripts, tasks, and routines &mdash; all on-device.</p>
+<div class="app-tags">
+<span class="tag">Shortcuts</span>
+<span class="tag">JavaScript</span>
+<span class="tag">Offline</span>
+</div>
+</div>
+</article>
+<article class="app-card reveal">
+<div class="app-content">
+<div class="app-head">
+<div class="app-icon"><svg viewBox="0 0 24 24" fill="none"><path d="M3 3V21H21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M7 14L11 10L15 14L20 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+<div><h4>VaultWorth</h4><span class="app-cat">Collection Valuation</span></div>
+</div>
+<p>Dynamic valuation engine for collectibles &mdash; watches, sneakers, cards, art &mdash; with private portfolio analytics.</p>
+<div class="app-tags">
+<span class="tag">Analytics</span>
+<span class="tag">Charts</span>
+<span class="tag">Local DB</span>
+</div>
+</div>
+</article>
+<article class="app-card reveal">
+<div class="app-content">
+<div class="app-head">
+<div class="app-icon"><svg viewBox="0 0 24 24" fill="none"><path d="M9 18H15M10 22H14M12 2C8.13 2 5 5.13 5 9C5 11.38 6.19 13.47 8 14.74V17C8 17.55 8.45 18 9 18H15C15.55 18 16 17.55 16 17V14.74C17.81 13.47 19 11.38 19 9C19 5.13 15.87 2 12 2Z" stroke="currentColor" stroke-width="2"/></svg></div>
+<div><h4>PostureLog</h4><span class="app-cat">Body Training</span></div>
+</div>
+<p>Privacy-respecting posture & training data recorder. Tracks sessions, progression, and recovery on-device.</p>
+<div class="app-tags">
+<span class="tag">Health</span>
+<span class="tag">Sensors</span>
+<span class="tag">Local</span>
+</div>
+</div>
+</article>
+<article class="app-card reveal">
+<div class="app-content">
+<div class="app-head">
+<div class="app-icon"><svg viewBox="0 0 24 24" fill="none"><rect x="3" y="11" width="18" height="11" rx="2" stroke="currentColor" stroke-width="2"/><path d="M7 11V7C7 4.24 9.24 2 12 2C14.76 2 17 4.24 17 7V11" stroke="currentColor" stroke-width="2"/></svg></div>
+<div><h4>DeedLock</h4><span class="app-cat">Document Vault</span></div>
+</div>
+<p>AES-256 encrypted vault for property deeds, certificates & housing documents. Biometric access. Zero cloud.</p>
+<div class="app-tags">
+<span class="tag">AES-256</span>
+<span class="tag">Biometric</span>
+<span class="tag">Vault</span>
+</div>
+</div>
+</article>
+<article class="app-card reveal">
+<div class="app-content">
+<div class="app-head">
+<div class="app-icon"><svg viewBox="0 0 24 24" fill="none"><path d="M12 3L14 10L21 12L14 14L12 21L10 14L3 12L10 10L12 3Z" stroke="currentColor" stroke-width="2"/></svg></div>
+<div><h4>Inkeep</h4><span class="app-cat">Idea Capture</span></div>
+</div>
+<p>Minimalist fragment sorter for ideas, sparks & inspirations. AI-assisted tagging happens entirely on-device.</p>
+<div class="app-tags">
+<span class="tag">Notes</span>
+<span class="tag">On-device AI</span>
+<span class="tag">Tags</span>
+</div>
+</div>
+</article>
+<article class="app-card reveal">
+<div class="app-content">
+<div class="app-head">
+<div class="app-icon"><svg viewBox="0 0 24 24" fill="none"><path d="M21 12V7C21 5.9 20.1 5 19 5H5C3.9 5 3 5.9 3 7V17C3 18.1 3.9 19 5 19H19C20.1 19 21 18.1 21 17V14" stroke="currentColor" stroke-width="2"/><path d="M16 12H22V18H16C14.9 18 14 17.1 14 16V14C14 12.9 14.9 12 16 12Z" stroke="currentColor" stroke-width="2"/></svg></div>
+<div><h4>Cadence</h4><span class="app-cat">Budget Engine</span></div>
+</div>
+<p>Periodic budget orchestration engine with cash-flow forecasting, envelope budgeting & zero-bank-sync privacy.</p>
+<div class="app-tags">
+<span class="tag">Finance</span>
+<span class="tag">Forecast</span>
+<span class="tag">Local</span>
+</div>
+</div>
+</article>
+</div>
+</div>
+</section>
+
+<!-- CAPABILITY MATRIX -->
+<section class="section" id="techstack">
+<div class="container">
+<div class="center-header reveal">
+<span class="section-tag">// 04 · CAPABILITY MATRIX</span>
+<h2 class="section-title">The craft we bring</h2>
+<p class="section-subtitle">Eight tightly integrated disciplines, refined over years of shipping into one cohesive practice.</p>
+</div>
+<div class="card-grid grid-4">
+<div class="cyber-card reveal">
+<span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span>
+<div class="card-icon"><svg viewBox="0 0 24 24"><use href="#ic-code"/></svg></div>
+<h3>Programmatic Core</h3>
+<p>Algorithmic generation &mdash; infinite variety, organic dynamism, real-time composition.</p>
+</div>
+<div class="cyber-card reveal">
+<span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span>
+<div class="card-icon"><svg viewBox="0 0 24 24"><use href="#ic-lock"/></svg></div>
+<h3>Local-First</h3>
+<p>Hardened on-device engine. No telemetry, no cloud sync unless you opt in.</p>
+</div>
+<div class="cyber-card reveal">
+<span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span>
+<div class="card-icon"><svg viewBox="0 0 24 24"><use href="#ic-bolt"/></svg></div>
+<h3>Native Performance</h3>
+<p>Cold start in milliseconds. Buttery 120 Hz interactions. Zero jank.</p>
+</div>
+<div class="cyber-card reveal">
+<span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span>
+<div class="card-icon"><svg viewBox="0 0 24 24"><use href="#ic-globe"/></svg></div>
+<h3>GDPR Native</h3>
+<p>Architected against GDPR, CCPA, LGPD, COPPA &mdash; privacy is the foundation.</p>
+</div>
+<div class="cyber-card reveal">
+<span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span>
+<div class="card-icon"><svg viewBox="0 0 24 24"><use href="#ic-cube"/></svg></div>
+<h3>Cross-Platform</h3>
+<p>iOS, iPadOS, macOS, visionOS, watchOS &mdash; one design language, native everywhere.</p>
+</div>
+<div class="cyber-card reveal">
+<span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span>
+<div class="card-icon"><svg viewBox="0 0 24 24"><use href="#ic-database"/></svg></div>
+<h3>Encrypted Sync</h3>
+<p>End-to-end encrypted optional sync with client-held keys. We can&rsquo;t read your data.</p>
+</div>
+<div class="cyber-card reveal">
+<span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span>
+<div class="card-icon"><svg viewBox="0 0 24 24"><use href="#ic-bulb"/></svg></div>
+<h3>AI On-Device</h3>
+<p>Sub-1B-parameter models run locally for tagging, search, classification. Zero data egress.</p>
+</div>
+<div class="cyber-card reveal">
+<span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span>
+<div class="card-icon"><svg viewBox="0 0 24 24"><use href="#ic-target"/></svg></div>
+<h3>ASO Native</h3>
+<p>App Store optimisation baked into every product &mdash; conversion-first from day one.</p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- METHODOLOGY FLOW -->
+<section class="section" id="approach" style="background: linear-gradient(180deg, transparent, rgba(15, 21, 53, 0.3), transparent);">
+<div class="container">
+<div class="center-header reveal">
+<span class="section-tag">// 05 · METHODOLOGY</span>
+<h2 class="section-title">How we ship</h2>
+<p class="section-subtitle">A predictable, transparent engagement cadence &mdash; from the first conversation to the App Store feature page.</p>
+</div>
+<div class="flow-grid">
+<div class="flow-step reveal">
+<div class="flow-num">01</div>
+<div class="flow-line"></div>
+<h4>Discover</h4>
+<p>Stakeholder interviews, technical constraints audit, success metrics &mdash; the one-page brief.</p>
+</div>
+<div class="flow-step reveal">
+<div class="flow-num">02</div>
+<div class="flow-line"></div>
+<h4>Architect</h4>
+<p>System diagram, clickable prototype, technical proof-of-concept for risky subsystems.</p>
+</div>
+<div class="flow-step reveal">
+<div class="flow-num">03</div>
+<div class="flow-line"></div>
+<h4>Build</h4>
+<p>Two-week sprints, TestFlight every Friday, weekly demo, ruthless scope hygiene.</p>
+</div>
+<div class="flow-step reveal">
+<div class="flow-num">04</div>
+<div class="flow-line"></div>
+<h4>Harden</h4>
+<p>Penetration testing, accessibility audit, App Store review, localisation, performance.</p>
+</div>
+<div class="flow-step reveal">
+<div class="flow-num">05</div>
+<div class="flow-line"></div>
+<h4>Iterate</h4>
+<p>Phased release, real-user monitoring, ASO experiments, monthly cycles on a scorecard.</p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- RECOGNITION -->
+<section class="section" id="recognition">
+<div class="container">
+<div class="center-header reveal">
+<span class="section-tag">// 06 · RECOGNITION</span>
+<h2 class="section-title">What partners & press say</h2>
+<p class="section-subtitle">A small selection of feedback from founders, designers, and operators we&rsquo;ve shipped alongside.</p>
+</div>
+<div class="quote-grid">
+<figure class="quote-card reveal">
+<span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span>
+<blockquote>&ldquo;Lunji delivered our second-generation iOS product in fourteen weeks &mdash; with a privacy architecture that passed our regulator&rsquo;s review on the first pass. We&rsquo;ve renewed for three more products since.&rdquo;</blockquote>
+<figcaption>
+<span class="q-name">Senior Product Lead</span>
+<span class="q-org">Regulated Fintech, London</span>
+</figcaption>
+</figure>
+<figure class="quote-card reveal">
+<span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span>
+<blockquote>&ldquo;The restraint is the design. Every animation earned its place, every screen said exactly one thing. Our App Store rating climbed from 3.4 to 4.7 within a quarter.&rdquo;</blockquote>
+<figcaption>
+<span class="q-name">Founder & CEO</span>
+<span class="q-org">Independent Studio, Edinburgh</span>
+</figcaption>
+</figure>
+<figure class="quote-card reveal">
+<span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span>
+<blockquote>&ldquo;Most studios promise privacy and ship AdMob. Lunji promise privacy and ship local-first architectures with end-to-end encryption. They are the genuine article.&rdquo;</blockquote>
+<figcaption>
+<span class="q-name">CTO</span>
+<span class="q-org">Health-tech platform, EU</span>
+</figcaption>
+</figure>
+</div>
+</div>
+</section>
+
+<!-- CTA -->
+<section class="section" id="cta">
+<div class="container">
+<div class="cta-block reveal">
+<div class="cta-bg" aria-hidden="true"></div>
+<span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span>
+<span class="section-tag">// 07 · MISSION ACCEPTED?</span>
+<h2 class="section-title" style="margin: 0 auto 1rem;">Have a product idea worth shipping?</h2>
+<p class="section-subtitle" style="margin: 0 auto 2rem;">We collaborate with founders, designers, and operators who refuse to ship bloated software. Tell us what you&rsquo;re building &mdash; we&rsquo;ll tell you if we&rsquo;re the right team.</p>
+<div class="cta-actions">
+<a class="btn btn-primary" href="contact.html">
+Initiate Project Brief
+<svg width="18" height="18" viewBox="0 0 24 24" fill="none"><use href="#ic-arrow-right"/></svg>
+</a>
+<a class="btn btn-ghost" href="services.html">See All Services</a>
+</div>
+</div>
+</div>
+</section>
+
+<footer class="site-footer" role="contentinfo">
+<div class="container">
+<div class="footer-grid">
+<div class="footer-brand">
+<a class="brand" href="index.html" aria-label="Lunji Trading home">
+<img class="brand-logo" src="images/logo.svg" alt="Lunji Trading logo">
+<span class="brand-text">
+<span class="brand-main">LUNJI TRADING</span>
+<span class="brand-sub">/ R&D STUDIO /</span>
+</span>
+</a>
+<p>An independent research & development studio based in the United Kingdom. Crafting minimalist, privacy-first, programmatic applications for the global market.</p>
+</div>
+<div class="footer-col">
+<h4>Navigate</h4>
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="services.html">Services</a></li>
+<li><a href="advantages.html">Advantages</a></li>
+<li><a href="news.html">Updates</a></li>
+<li><a href="contact.html">Contact</a></li>
+</ul>
+</div>
+<div class="footer-col">
+<h4>Studio</h4>
+<ul>
+<li><a href="mailto:contact@lunjitrading.com">contact@lunjitrading.com</a></li>
+<li><a href="mailto:support@lunjitrading.com">support@lunjitrading.com</a></li>
+<li>Stirling Innovation Park, UK</li>
+</ul>
+</div>
+<div class="footer-col">
+<h4>Legal</h4>
+<ul>
+<li><a href="privacy.html">Privacy Policy</a></li>
+<li><a href="terms.html">Terms of Service</a></li>
+<li><a href="privacy.html#cookies">Cookie Notice</a></li>
+<li><a href="privacy.html#dpo">Data Protection</a></li>
+</ul>
+</div>
+</div>
+<div class="footer-bottom">
+<p>© 2022–2026 Lunji Trading. All rights reserved. Crafted in Scotland.</p>
+<div class="legal-links">
+<a href="privacy.html">Privacy Policy</a>
+<a href="terms.html">Terms of Service</a>
+<a href="contact.html">Contact</a>
+</div>
+<div class="status-bar">
+<span class="status-dot"></span>
+ALL SYSTEMS OPERATIONAL
+</div>
+</div>
+</div>
+</footer>
+
+<button class="back-to-top" aria-label="Back to top" style="position:fixed;bottom:30px;right:30px;width:48px;height:48px;border:1px solid var(--neon-cyan);background:rgba(5,8,22,0.9);color:var(--neon-cyan);border-radius:50%;cursor:pointer;opacity:0;visibility:hidden;transition:all 0.3s;z-index:998;">
+<svg width="20" height="20" viewBox="0 0 24 24" fill="none" style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%)"><use href="#ic-arrow-up"/></svg>
+</button>
+
+<script src="js/main.js"></script>
+</body>
+</html>
