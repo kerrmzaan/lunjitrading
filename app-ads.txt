@@ -1,4 +1,5 @@
 #meta
 facebook.com, 1436980774888352, DIRECT, c3e20eee3f780d68
 facebook.com, 1212083115327725, RESELLER, c3e20eee3f780d68
-
+# admob
+google.com, pub-5702454149237501, DIRECT, f08c47fec0942fa0
